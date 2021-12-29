@@ -13,7 +13,7 @@ if the file is of such a extension then you will be asked to use a default profi
 
 a Profile is of the following type:
 
-		[profile_context] profile_args
+[profile_context] profile_args
 
 > profile args cannot be written in next line. It must complete in the
 > same line.
