@@ -82,3 +82,4 @@ Enter directory name:
 Enter your directory name which you want to delete.
 
 >For security purposes, system directories like lib, bin etc. cannot be deleted .
+>Also directories with items inside them cannot be deleted .
