@@ -16,6 +16,8 @@ As it suggests, It clears and refreshes the screen.
 It exits from the handle and goes to the main screen.
 * **HEX :**
 It displays hexadecimal format of the contents of the handled file.
+* **NANO :**
+It opens the nano editor and enables you the edit the file.
 
 ### Testing Commands
 
@@ -27,5 +29,3 @@ It will get the current profile and display it.
 * **CC :**
 It will open the context file and it enables you to edit or add profiles.
 > Adding profiles should be done with proper syntax given in the profiling wiki.
-
-
