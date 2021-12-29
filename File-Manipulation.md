@@ -11,15 +11,12 @@
 Pydirman supports custom profiling for use of special profiles, i.e. compile arguments that C, C++ uses during custom build. 
 if the file is of such a extension then you will be asked to use a default profile (No custom build) or a previous profile or a whole new profile.
 
-a Profile is of the following type:
+a Profile is of the following type: `[profile_context] profile_args`
 
-`[profile_context] profile_args`
-
-> profile args cannot be written in next line. It must complete in the
+> profile_args cannot be written in next line. It must complete in the
 > same line.
 
-A profile context is like it's name. It is used to identify and load the profile
-args in the file handler.
+A profile context is like it's name. It is used to identify and load the profile_args in the file handler.
 
 ### Example
 ---
