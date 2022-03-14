@@ -29,5 +29,5 @@ It will get the current profile and display it.
 * **CC :**
 It will open the context file and it enables you to edit or add profiles.
 * **RC :**
-It will delete your current context and set your profiles to ''.
+It will delete your current context and set your profile to ''.
 > Adding profiles should be done with proper syntax given in the profiling wiki.
